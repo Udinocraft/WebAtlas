@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">WebAtlas</title>
+  <desc id="desc">WebAtlas: Surface Web and Dark Web research, documentation and mapping. 124 sites, 20 categories, versioned risk assessments.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="0.55" stop-color="#111a33"/>
+      <stop offset="1" stop-color="#1d0f33"/>
+    </linearGradient>
+    <radialGradient id="glowS" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowD" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <rect width="1280" height="360" fill="url(#grid)"/>
+
+  <!-- network graph (right side) -->
+  <g transform="translate(1030,180) scale(0.72)">
+    <circle cx="-150" cy="0" r="120" fill="url(#glowS)"/>
+    <circle cx="150" cy="0" r="120" fill="url(#glowD)"/>
+    <g stroke-width="1.5" fill="none">
+      <!-- surface web spokes -->
+      <g stroke="#60a5fa" stroke-opacity="0.55">
+        <line x1="-150" y1="0" x2="-270" y2="-110"/><line x1="-150" y1="0" x2="-300" y2="-55"/>
+        <line x1="-150" y1="0" x2="-315" y2="5"/><line x1="-150" y1="0" x2="-295" y2="70"/>
+        <line x1="-150" y1="0" x2="-255" y2="125"/><line x1="-150" y1="0" x2="-190" y2="-140"/>
+        <line x1="-150" y1="0" x2="-175" y2="145"/>
+      </g>
+      <!-- dark web spokes -->
+      <g stroke="#a78bfa" stroke-opacity="0.55">
+        <line x1="150" y1="0" x2="270" y2="-110"/><line x1="150" y1="0" x2="305" y2="-40"/>
+        <line x1="150" y1="0" x2="300" y2="45"/><line x1="150" y1="0" x2="255" y2="125"/>
+        <line x1="150" y1="0" x2="180" y2="-145"/><line x1="150" y1="0" x2="190" y2="140"/>
+      </g>
+      <line x1="-150" y1="0" x2="150" y2="0" stroke="#e5e7eb" stroke-opacity="0.7" stroke-width="3"/>
+    </g>
+    <!-- surface nodes -->
+    <g fill="#3b82f6">
+      <circle cx="-270" cy="-110" r="7"/><circle cx="-300" cy="-55" r="6"/><circle cx="-315" cy="5" r="8"/>
+      <circle cx="-295" cy="70" r="6"/><circle cx="-255" cy="125" r="7"/><circle cx="-190" cy="-140" r="6"/>
+      <circle cx="-175" cy="145" r="6"/>
+    </g>
+    <!-- dark nodes coloured by risk level -->
+    <circle cx="270" cy="-110" r="7" fill="#16a34a"/>
+    <circle cx="305" cy="-40" r="7" fill="#eab308"/>
+    <circle cx="300" cy="45" r="8" fill="#dc2626"/>
+    <circle cx="255" cy="125" r="6" fill="#6b7280"/>
+    <circle cx="180" cy="-145" r="6" fill="#dc2626"/>
+    <circle cx="190" cy="140" r="6" fill="#ea580c"/>
+
+    <circle cx="-150" cy="0" r="46" fill="#1d4ed8" stroke="#93c5fd" stroke-width="2"/>
+    <text x="-150" y="-4" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#fff">Surface</text>
+    <text x="-150" y="15" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#dbeafe">81 sites</text>
+
+    <circle cx="150" cy="0" r="46" fill="#5b21b6" stroke="#c4b5fd" stroke-width="2"/>
+    <text x="150" y="-4" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#fff">Dark</text>
+    <text x="150" y="15" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#ede9fe">43 sites</text>
+
+    <circle cx="0" cy="0" r="30" fill="#0b1020" stroke="#e5e7eb" stroke-width="2"/>
+    <text x="0" y="5" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#fff">124</text>
+  </g>
+
+  <!-- title block (left side) -->
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="64" y="132" font-size="72" font-weight="800" fill="#ffffff" letter-spacing="-1">Web<tspan fill="#a78bfa">Atlas</tspan></text>
+    <text x="66" y="176" font-size="20" fill="#cbd5e1">Surface Web &amp; Dark Web research, documentation and mapping</text>
+    <text x="66" y="206" font-size="16" fill="#94a3b8">Pesquisa, documentação e mapeamento da Surface Web e da Dark Web</text>
+
+    <g transform="translate(66,246)" font-size="14" font-weight="700">
+      <rect width="96" height="30" rx="15" fill="#16a34a"/><text x="48" y="20" text-anchor="middle" fill="#fff">GREEN 11</text>
+      <rect x="106" width="104" height="30" rx="15" fill="#eab308"/><text x="158" y="20" text-anchor="middle" fill="#111827">YELLOW 10</text>
+      <rect x="220" width="82" height="30" rx="15" fill="#dc2626"/><text x="261" y="20" text-anchor="middle" fill="#fff">RED 17</text>
+      <rect x="312" width="122" height="30" rx="15" fill="#6b7280"/><text x="373" y="20" text-anchor="middle" fill="#fff">UNKNOWN 3</text>
+      <rect x="444" width="96" height="30" rx="15" fill="#ea580c"/><text x="492" y="20" text-anchor="middle" fill="#fff">REVIEW 1</text>
+    </g>
+    <text x="66" y="314" font-size="14" fill="#64748b">v1.3 · 10 Dec 2026 · PT-BR / EN-GB · no .onion addresses recorded</text>
+  </g>
+</svg>
