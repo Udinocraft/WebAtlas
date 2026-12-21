@@ -1,0 +1,1363 @@
+{
+ "WEB-001": {
+  "type": "vector",
+  "source": "logos:facebook",
+  "mark_file": "WEB-001.png",
+  "size": [
+   344,
+   344
+  ],
+  "mark_size": [
+   344,
+   344
+  ]
+ },
+ "WEB-002": {
+  "type": "vector",
+  "source": "skill-icons:instagram",
+  "mark_file": "WEB-002.png",
+  "size": [
+   344,
+   344
+  ],
+  "mark_size": [
+   344,
+   344
+  ]
+ },
+ "WEB-003": {
+  "type": "vector",
+  "source": "simple-icons:x",
+  "mark_file": "WEB-003.png",
+  "size": [
+   338,
+   344
+  ],
+  "mark_size": [
+   338,
+   344
+  ]
+ },
+ "WEB-004": {
+  "type": "vector",
+  "source": "logos:linkedin-icon",
+  "mark_file": "WEB-004.png",
+  "size": [
+   344,
+   344
+  ],
+  "mark_size": [
+   344,
+   344
+  ]
+ },
+ "WEB-005": {
+  "type": "vector",
+  "source": "logos:tiktok-icon",
+  "mark_file": "WEB-005.png",
+  "size": [
+   307,
+   344
+  ],
+  "mark_size": [
+   307,
+   344
+  ]
+ },
+ "WEB-006": {
+  "type": "vector",
+  "source": "logos:pinterest",
+  "mark_file": "WEB-006.png",
+  "size": [
+   344,
+   344
+  ],
+  "mark_size": [
+   344,
+   344
+  ]
+ },
+ "WEB-007": {
+  "type": "vector",
+  "source": "simple-icons:snapchat (composed on brand yellow)",
+  "mark_file": "WEB-007.png",
+  "size": [
+   344,
+   344
+  ],
+  "mark_size": [
+   344,
+   344
+  ]
+ },
+ "WEB-008": {
+  "type": "vector",
+  "source": "logos:threads-icon",
+  "mark_file": "WEB-008.png",
+  "size": [
+   305,
+   344
+  ],
+  "mark_size": [
+   305,
+   344
+  ]
+ },
+ "WEB-009": {
+  "type": "vector",
+  "source": "logos:mastodon-icon",
+  "mark_file": "WEB-009.png",
+  "size": [
+   323,
+   344
+  ],
+  "mark_size": [
+   323,
+   344
+  ]
+ },
+ "WEB-010": {
+  "type": "vector",
+  "source": "logos:bluesky",
+  "mark_file": "WEB-010.png",
+  "size": [
+   344,
+   306
+  ],
+  "mark_size": [
+   344,
+   306
+  ]
+ },
+ "WEB-011": {
+  "type": "vector",
+  "source": "logos:discord-icon",
+  "mark_file": "WEB-011.png",
+  "size": [
+   344,
+   272
+  ],
+  "mark_size": [
+   344,
+   272
+  ]
+ },
+ "WEB-012": {
+  "type": "vector",
+  "source": "simple-icons:bbc",
+  "mark_file": "WEB-012.png",
+  "size": [
+   344,
+   116
+  ],
+  "mark_size": [
+   344,
+   116
+  ]
+ },
+ "WEB-013": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   340,
+   110,
+   660,
+   160
+  ],
+  "mark_file": "WEB-013.png",
+  "size": [
+   480,
+   63
+  ],
+  "mark_size": [
+   480,
+   63
+  ]
+ },
+ "WEB-014": {
+  "type": "vector",
+  "source": "simple-icons:newyorktimes",
+  "mark_file": "WEB-014.png",
+  "size": [
+   271,
+   344
+  ],
+  "mark_size": [
+   271,
+   344
+  ]
+ },
+ "WEB-015": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   20,
+   125,
+   160,
+   200
+  ],
+  "mark_file": "WEB-015.png",
+  "size": [
+   231,
+   120
+  ],
+  "mark_size": [
+   231,
+   120
+  ]
+ },
+ "WEB-016": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   444,
+   116,
+   489,
+   161
+  ],
+  "mark_file": "WEB-016.png",
+  "size": [
+   120,
+   120
+  ],
+  "mark_size": [
+   120,
+   120
+  ]
+ },
+ "WEB-017": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   85,
+   62,
+   192,
+   112
+  ],
+  "mark_file": "WEB-017.png",
+  "size": [
+   289,
+   120
+  ],
+  "mark_size": [
+   289,
+   120
+  ]
+ },
+ "WEB-018": {
+  "type": "vector",
+  "source": "simple-icons:cnn (white on brand red)",
+  "mark_file": "WEB-018.png",
+  "size": [
+   344,
+   344
+  ],
+  "mark_size": [
+   344,
+   344
+  ]
+ },
+ "WEB-019": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   15,
+   98,
+   120,
+   138
+  ],
+  "mark_box": [
+   15,
+   98,
+   52,
+   138
+  ],
+  "mark_file": "WEB-019-mark.png",
+  "size": [
+   375,
+   120
+  ],
+  "mark_size": [
+   120,
+   120
+  ]
+ },
+ "WEB-020": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   24,
+   58,
+   60,
+   98
+  ],
+  "mark_file": "WEB-020.png",
+  "size": [
+   120,
+   130
+  ],
+  "mark_size": [
+   120,
+   130
+  ]
+ },
+ "WEB-021": {
+  "type": "vector",
+  "source": "simple-icons:deutschewelle",
+  "mark_file": "WEB-021.png",
+  "size": [
+   344,
+   207
+  ],
+  "mark_size": [
+   344,
+   207
+  ]
+ },
+ "WEB-022": {
+  "type": "vector",
+  "source": "logos:yahoo",
+  "mark": "simple-icons:yahoo",
+  "mark_file": "WEB-022-mark.png",
+  "size": [
+   344,
+   113
+  ],
+  "mark_size": [
+   344,
+   303
+  ]
+ },
+ "WEB-023": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   0,
+   116,
+   74,
+   146
+  ],
+  "mark_file": "WEB-023.png",
+  "size": [
+   296,
+   120
+  ],
+  "mark_size": [
+   296,
+   120
+  ]
+ },
+ "WEB-024": {
+  "type": "vector",
+  "source": "drawn: Olympic rings (official colours)",
+  "mark_file": "WEB-024.png",
+  "size": [
+   344,
+   175
+  ],
+  "mark_size": [
+   344,
+   175
+  ]
+ },
+ "WEB-025": {
+  "type": "vector",
+  "source": "simple-icons:ufc",
+  "mark_file": "WEB-025.png",
+  "size": [
+   344,
+   135
+  ],
+  "mark_size": [
+   344,
+   135
+  ]
+ },
+ "WEB-026": {
+  "type": "vector",
+  "source": "simple-icons:fifa",
+  "mark_file": "WEB-026.png",
+  "size": [
+   344,
+   129
+  ],
+  "mark_size": [
+   344,
+   129
+  ]
+ },
+ "WEB-027": {
+  "type": "vector",
+  "source": "simple-icons:f1",
+  "mark_file": "WEB-027.png",
+  "size": [
+   344,
+   104
+  ],
+  "mark_size": [
+   344,
+   104
+  ]
+ },
+ "WEB-028": {
+  "type": "vector",
+  "source": "simple-icons:nba",
+  "mark_file": "WEB-028.png",
+  "size": [
+   165,
+   344
+  ],
+  "mark_size": [
+   165,
+   344
+  ]
+ },
+ "WEB-029": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   25,
+   58,
+   134,
+   104
+  ],
+  "mark_box": [
+   25,
+   58,
+   57,
+   104
+  ],
+  "mark_file": "WEB-029-mark.png",
+  "size": [
+   284,
+   120
+  ],
+  "mark_size": [
+   120,
+   172
+  ]
+ },
+ "WEB-030": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   128,
+   68,
+   192,
+   128
+  ],
+  "mark_file": "WEB-030.png",
+  "size": [
+   120,
+   120
+  ],
+  "mark_size": [
+   120,
+   120
+  ]
+ },
+ "WEB-031": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   4,
+   70,
+   96,
+   106
+  ],
+  "mark_file": "WEB-031.png",
+  "size": [
+   391,
+   120
+  ],
+  "mark_size": [
+   391,
+   120
+  ]
+ },
+ "WEB-032": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   4,
+   70,
+   100,
+   106
+  ],
+  "mark_file": "WEB-032.png",
+  "size": [
+   394,
+   120
+  ],
+  "mark_size": [
+   394,
+   120
+  ]
+ },
+ "WEB-033": {
+  "type": "vector",
+  "source": "simple-icons:betfair",
+  "mark_file": "WEB-033.png",
+  "size": [
+   344,
+   260
+  ],
+  "mark_size": [
+   344,
+   260
+  ]
+ },
+ "WEB-034": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   45,
+   108,
+   140,
+   148
+  ],
+  "mark_file": "WEB-034.png",
+  "size": [
+   298,
+   120
+  ],
+  "mark_size": [
+   298,
+   120
+  ]
+ },
+ "WEB-035": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   60,
+   140,
+   130,
+   215
+  ],
+  "mark_file": "WEB-035.png",
+  "size": [
+   122,
+   120
+  ],
+  "mark_size": [
+   122,
+   120
+  ]
+ },
+ "WEB-036": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   118,
+   68,
+   262,
+   104
+  ],
+  "mark_file": "WEB-036.png",
+  "size": [
+   480,
+   120
+  ],
+  "mark_size": [
+   480,
+   120
+  ]
+ },
+ "WEB-037": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   45,
+   108,
+   140,
+   148
+  ],
+  "note": "gov.br identity taken from the WEB-034 evidence (see report)",
+  "mark_file": "WEB-037.png",
+  "size": [
+   298,
+   120
+  ],
+  "mark_size": [
+   298,
+   120
+  ]
+ },
+ "WEB-038": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   75,
+   88,
+   190,
+   130
+  ],
+  "mark_box": [
+   75,
+   88,
+   100,
+   130
+  ],
+  "mark_file": "WEB-038-mark.png",
+  "size": [
+   337,
+   120
+  ],
+  "mark_size": [
+   120,
+   125
+  ]
+ },
+ "WEB-039": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   25,
+   120,
+   240,
+   200
+  ],
+  "mark_box": [
+   25,
+   120,
+   91,
+   200
+  ],
+  "mark_file": "WEB-039-mark.png",
+  "size": [
+   327,
+   120
+  ],
+  "mark_size": [
+   120,
+   158
+  ]
+ },
+ "WEB-040": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   455,
+   95,
+   545,
+   180
+  ],
+  "mark_file": "WEB-040.png",
+  "size": [
+   135,
+   120
+  ],
+  "mark_size": [
+   135,
+   120
+  ]
+ },
+ "WEB-041": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   5,
+   100,
+   160,
+   160
+  ],
+  "mark_box": [
+   5,
+   100,
+   52,
+   160
+  ],
+  "mark_file": "WEB-041-mark.png",
+  "size": [
+   378,
+   120
+  ],
+  "mark_size": [
+   120,
+   131
+  ]
+ },
+ "WEB-042": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   28,
+   48,
+   90,
+   142
+  ],
+  "mark_file": "WEB-042.png",
+  "size": [
+   120,
+   227
+  ],
+  "mark_size": [
+   120,
+   227
+  ]
+ },
+ "WEB-043": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   8,
+   70,
+   72,
+   130
+  ],
+  "mark_file": "WEB-043.png",
+  "size": [
+   128,
+   120
+  ],
+  "mark_size": [
+   128,
+   120
+  ]
+ },
+ "WEB-044": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   1,
+   99,
+   54,
+   164
+  ],
+  "mark_file": "WEB-044.png",
+  "size": [
+   120,
+   134
+  ],
+  "mark_size": [
+   120,
+   134
+  ]
+ },
+ "WEB-045": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   26,
+   136,
+   142,
+   262
+  ],
+  "mark_file": "WEB-045.png",
+  "size": [
+   120,
+   122
+  ],
+  "mark_size": [
+   120,
+   122
+  ]
+ },
+ "WEB-046": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   45,
+   105,
+   140,
+   145
+  ],
+  "mark_file": "WEB-046.png",
+  "size": [
+   289,
+   120
+  ],
+  "mark_size": [
+   289,
+   120
+  ]
+ },
+ "WEB-047": {
+  "type": "vector",
+  "source": "simple-icons:archlinux",
+  "mark_file": "WEB-047.png",
+  "size": [
+   344,
+   328
+  ],
+  "mark_size": [
+   344,
+   328
+  ]
+ },
+ "WEB-048": {
+  "type": "vector",
+  "source": "logos:debian",
+  "mark_file": "WEB-048.png",
+  "size": [
+   281,
+   344
+  ],
+  "mark_size": [
+   281,
+   344
+  ]
+ },
+ "WEB-049": {
+  "type": "vector",
+  "source": "logos:microsoft-windows-icon",
+  "mark_file": "WEB-049.png",
+  "size": [
+   344,
+   344
+  ],
+  "mark_size": [
+   344,
+   344
+  ]
+ },
+ "WEB-050": {
+  "type": "vector",
+  "source": "logos:freebsd",
+  "mark_file": "WEB-050.png",
+  "size": [
+   344,
+   339
+  ],
+  "mark_size": [
+   344,
+   339
+  ]
+ },
+ "WEB-051": {
+  "type": "vector",
+  "source": "devicon:kalilinux",
+  "mark_file": "WEB-051.png",
+  "size": [
+   344,
+   262
+  ],
+  "mark_size": [
+   344,
+   262
+  ]
+ },
+ "WEB-052": {
+  "type": "vector",
+  "source": "simple-icons:ubuntu",
+  "mark_file": "WEB-052.png",
+  "size": [
+   344,
+   333
+  ],
+  "mark_size": [
+   344,
+   333
+  ]
+ },
+ "WEB-053": {
+  "type": "vector",
+  "source": "logos:fedora",
+  "mark_file": "WEB-053.png",
+  "size": [
+   344,
+   344
+  ],
+  "mark_size": [
+   344,
+   344
+  ]
+ },
+ "WEB-054": {
+  "type": "vector",
+  "source": "logos:linux-mint",
+  "mark_file": "WEB-054.png",
+  "size": [
+   344,
+   344
+  ],
+  "mark_size": [
+   344,
+   344
+  ]
+ },
+ "WEB-055": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   280,
+   240,
+   760,
+   335
+  ],
+  "mark_file": "WEB-055.png",
+  "size": [
+   480,
+   111
+  ],
+  "mark_size": [
+   480,
+   111
+  ]
+ },
+ "WEB-056": {
+  "type": "vector",
+  "source": "logos:reddit-icon",
+  "mark_file": "WEB-056.png",
+  "size": [
+   344,
+   344
+  ],
+  "mark_size": [
+   344,
+   344
+  ]
+ },
+ "WEB-057": {
+  "type": "vector",
+  "source": "logos:stackoverflow-icon",
+  "mark_file": "WEB-057.png",
+  "size": [
+   295,
+   344
+  ],
+  "mark_size": [
+   295,
+   344
+  ]
+ },
+ "WEB-058": {
+  "type": "vector",
+  "source": "logos:github-icon",
+  "mark_file": "WEB-058.png",
+  "size": [
+   344,
+   337
+  ],
+  "mark_size": [
+   344,
+   337
+  ]
+ },
+ "WEB-059": {
+  "type": "vector",
+  "source": "logos:cloudflare-icon",
+  "mark_file": "WEB-059.png",
+  "size": [
+   344,
+   170
+  ],
+  "mark_size": [
+   344,
+   170
+  ]
+ },
+ "WEB-060": {
+  "type": "vector",
+  "source": "simple-icons:owasp",
+  "mark_file": "WEB-060.png",
+  "size": [
+   344,
+   344
+  ],
+  "mark_size": [
+   344,
+   344
+  ]
+ },
+ "WEB-061": {
+  "type": "vector",
+  "source": "simple-icons:mozilla",
+  "mark_file": "WEB-061.png",
+  "size": [
+   298,
+   344
+  ],
+  "mark_size": [
+   298,
+   344
+  ]
+ },
+ "WEB-062": {
+  "type": "vector",
+  "source": "logos:gnu",
+  "mark_file": "WEB-062.png",
+  "size": [
+   344,
+   337
+  ],
+  "mark_size": [
+   344,
+   337
+  ]
+ },
+ "WEB-063": {
+  "type": "vector",
+  "source": "logos:youtube-icon",
+  "mark_file": "WEB-063.png",
+  "size": [
+   344,
+   248
+  ],
+  "mark_size": [
+   344,
+   248
+  ]
+ },
+ "WEB-064": {
+  "type": "vector",
+  "source": "simple-icons:wikipedia",
+  "mark_file": "WEB-064.png",
+  "size": [
+   344,
+   228
+  ],
+  "mark_size": [
+   344,
+   228
+  ]
+ },
+ "WEB-065": {
+  "type": "vector",
+  "source": "simple-icons:internetarchive",
+  "mark_file": "WEB-065.png",
+  "size": [
+   309,
+   344
+  ],
+  "mark_size": [
+   309,
+   344
+  ]
+ },
+ "WEB-066": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   470,
+   62,
+   548,
+   120
+  ],
+  "mark_file": "WEB-066.png",
+  "size": [
+   138,
+   120
+  ],
+  "mark_size": [
+   138,
+   120
+  ]
+ },
+ "WEB-067": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   12,
+   66,
+   82,
+   108
+  ],
+  "mark_file": "WEB-067.png",
+  "size": [
+   200,
+   120
+  ],
+  "mark_size": [
+   200,
+   120
+  ]
+ },
+ "WEB-068": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   14,
+   58,
+   272,
+   108
+  ],
+  "mark_box": [
+   14,
+   58,
+   64,
+   108
+  ],
+  "mark_file": "WEB-068-mark.png",
+  "size": [
+   480,
+   93
+  ],
+  "mark_size": [
+   122,
+   120
+  ]
+ },
+ "WEB-069": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   6,
+   68,
+   122,
+   120
+  ],
+  "mark_box": [
+   6,
+   68,
+   44,
+   120
+  ],
+  "mark_file": "WEB-069-mark.png",
+  "size": [
+   348,
+   120
+  ],
+  "mark_size": [
+   120,
+   126
+  ]
+ },
+ "WEB-070": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   10,
+   140,
+   188,
+   212
+  ],
+  "mark_box": [
+   10,
+   140,
+   72,
+   212
+  ],
+  "mark_file": "WEB-070-mark.png",
+  "size": [
+   278,
+   120
+  ],
+  "mark_size": [
+   120,
+   144
+  ]
+ },
+ "WEB-071": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   10,
+   144,
+   200,
+   172
+  ],
+  "mark_box": [
+   158,
+   144,
+   200,
+   172
+  ],
+  "mark_file": "WEB-071-mark.png",
+  "size": [
+   480,
+   62
+  ],
+  "mark_size": [
+   205,
+   120
+  ]
+ },
+ "WEB-072": {
+  "type": "vector",
+  "source": "simple-icons:nubank",
+  "mark_file": "WEB-072.png",
+  "size": [
+   344,
+   199
+  ],
+  "mark_size": [
+   344,
+   199
+  ]
+ },
+ "WEB-073": {
+  "type": "vector",
+  "source": "simple-icons:mercadopago",
+  "mark_file": "WEB-073.png",
+  "size": [
+   344,
+   243
+  ],
+  "mark_size": [
+   344,
+   243
+  ]
+ },
+ "WEB-074": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   150,
+   75,
+   388,
+   113
+  ],
+  "mark_box": [
+   210,
+   74,
+   248,
+   114
+  ],
+  "mark_file": "WEB-074-mark.png",
+  "size": [
+   480,
+   59
+  ],
+  "mark_size": [
+   140,
+   120
+  ]
+ },
+ "WEB-075": {
+  "type": "vector",
+  "source": "simple-icons:chase",
+  "mark_file": "WEB-075.png",
+  "size": [
+   344,
+   344
+  ],
+  "mark_size": [
+   344,
+   344
+  ]
+ },
+ "WEB-076": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   38,
+   74,
+   134,
+   110
+  ],
+  "mark_file": "WEB-076.png",
+  "size": [
+   372,
+   120
+  ],
+  "mark_size": [
+   372,
+   120
+  ]
+ },
+ "WEB-077": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   28,
+   128,
+   168,
+   168
+  ],
+  "mark_box": [
+   28,
+   128,
+   62,
+   168
+  ],
+  "mark_file": "WEB-077-mark.png",
+  "size": [
+   473,
+   120
+  ],
+  "mark_size": [
+   120,
+   124
+  ]
+ },
+ "WEB-078": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   38,
+   70,
+   90,
+   122
+  ],
+  "mark_file": "WEB-078.png",
+  "size": [
+   123,
+   120
+  ],
+  "mark_size": [
+   123,
+   120
+  ]
+ },
+ "WEB-079": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   4,
+   112,
+   178,
+   156
+  ],
+  "mark_box": [
+   4,
+   112,
+   46,
+   156
+  ],
+  "mark_file": "WEB-079-mark.png",
+  "size": [
+   472,
+   120
+  ],
+  "mark_size": [
+   120,
+   126
+  ]
+ },
+ "WEB-080": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   18,
+   72,
+   62,
+   116
+  ],
+  "mark_file": "WEB-080.png",
+  "size": [
+   120,
+   124
+  ],
+  "mark_size": [
+   120,
+   124
+  ]
+ },
+ "WEB-081": {
+  "type": "evidence-crop",
+  "file": "screenshots.pdf",
+  "box": [
+   112,
+   70,
+   294,
+   117
+  ],
+  "mark_box": [
+   112,
+   70,
+   153,
+   117
+  ],
+  "mark_file": "WEB-081-mark.png",
+  "size": [
+   480,
+   105
+  ],
+  "mark_size": [
+   120,
+   130
+  ]
+ }
+}

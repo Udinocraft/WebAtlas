@@ -1,5 +1,7 @@
 [🌐 WebAtlas](../../../README.md) › [Dark Web](../../README.md) › [Forums & Communities](..) › DARK-042-Darknet Army Forum
 
+<p align="center"><img src="../../../assets/logos/dark/DARK-042.png" alt="Darknet Army Forum" height="80"></p>
+
 # Darknet Army Forum
 
 ![Risk: RED · Extreme risk](https://img.shields.io/badge/Risk-RED%20%C2%B7%20Extreme%20risk-dc2626?style=for-the-badge) ![DARK-042](https://img.shields.io/badge/ID-DARK--042-111827?style=for-the-badge)

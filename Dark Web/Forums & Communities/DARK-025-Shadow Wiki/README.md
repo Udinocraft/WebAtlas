@@ -1,5 +1,7 @@
 [🌐 WebAtlas](../../../README.md) › [Dark Web](../../README.md) › [Forums & Communities](..) › DARK-025-Shadow Wiki
 
+<p align="center"><img src="../../../assets/logos/dark/DARK-025.png" alt="Shadow Wiki" height="80"></p>
+
 # Shadow Wiki
 
 ![Risk: YELLOW · Moderate risk](https://img.shields.io/badge/Risk-YELLOW%20%C2%B7%20Moderate%20risk-eab308?style=for-the-badge) ![DARK-025](https://img.shields.io/badge/ID-DARK--025-111827?style=for-the-badge)
@@ -21,6 +23,8 @@
 
 | Document / Documento | Language / Idioma | Link |
 |---|---|---|
+| Site documentation / Documentação do site | 🇬🇧 English | [Documentation_Shadow_Wiki_EN-GB.md](Documentation_Shadow_Wiki_EN-GB.md) |
+| Site documentation / Documentação do site | 🇧🇷 Português | [Documentacao_Shadow_Wiki_PT-BR.md](Documentacao_Shadow_Wiki_PT-BR.md) |
 | Risk notice / Aviso de risco | 🇬🇧 English | [Risk_Notice_Yellow_Dark_Web_EN-GB.md](Risk_Notice_Yellow_Dark_Web_EN-GB.md) |
 | Risk notice / Aviso de risco | 🇧🇷 Português | [Aviso_de_Risco_Amarelo_Dark_Web_PT-BR.md](Aviso_de_Risco_Amarelo_Dark_Web_PT-BR.md) |
 

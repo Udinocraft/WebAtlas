@@ -1,5 +1,7 @@
 [🌐 WebAtlas](../../../README.md) › [Dark Web](../../README.md) › [Other Services](..) › DARK-031-Dig-AI
 
+<p align="center"><img src="../../../assets/logos/dark/DARK-031.png" alt="Dig-AI" height="80"></p>
+
 # Dig-AI
 
 ![Risk: YELLOW · Moderate risk](https://img.shields.io/badge/Risk-YELLOW%20%C2%B7%20Moderate%20risk-eab308?style=for-the-badge) ![DARK-031](https://img.shields.io/badge/ID-DARK--031-111827?style=for-the-badge)
@@ -21,6 +23,8 @@
 
 | Document / Documento | Language / Idioma | Link |
 |---|---|---|
+| Site documentation / Documentação do site | 🇬🇧 English | [Documentation_Dig_AI_EN-GB.md](Documentation_Dig_AI_EN-GB.md) |
+| Site documentation / Documentação do site | 🇧🇷 Português | [Documentacao_Dig_AI_PT-BR.md](Documentacao_Dig_AI_PT-BR.md) |
 | Risk notice / Aviso de risco | 🇬🇧 English | [Risk_Notice_Yellow_Dark_Web_EN-GB.md](Risk_Notice_Yellow_Dark_Web_EN-GB.md) |
 | Risk notice / Aviso de risco | 🇧🇷 Português | [Aviso_de_Risco_Amarelo_Dark_Web_PT-BR.md](Aviso_de_Risco_Amarelo_Dark_Web_PT-BR.md) |
 

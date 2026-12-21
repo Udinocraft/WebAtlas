@@ -1,5 +1,7 @@
 [🌐 WebAtlas](../../../README.md) › [Dark Web](../../README.md) › [Illegal Markets](..) › DARK-014-USAcitizenshie
 
+<p align="center"><img src="../../../assets/logos/dark/DARK-014.png" alt="USAcitizenship" height="80"></p>
+
 # USAcitizenship
 
 ![Risk: RED · Extreme risk](https://img.shields.io/badge/Risk-RED%20%C2%B7%20Extreme%20risk-dc2626?style=for-the-badge) ![DARK-014](https://img.shields.io/badge/ID-DARK--014-111827?style=for-the-badge)
@@ -21,6 +23,8 @@
 
 | Document / Documento | Language / Idioma | Link |
 |---|---|---|
+| Risk report (red) / Relatório de risco (vermelho) | 🇬🇧 English | [Risk_Report_Red_USAcitizenship_EN-GB.md](Risk_Report_Red_USAcitizenship_EN-GB.md) |
+| Risk report (red) / Relatório de risco (vermelho) | 🇧🇷 Português | [Relatorio_Risco_Vermelho_USAcitizenship_PT-BR.md](Relatorio_Risco_Vermelho_USAcitizenship_PT-BR.md) |
 | Risk notice / Aviso de risco | 🇬🇧 English | [Risk_Notice_Unknown_Dark_Web_EN-GB.md](Risk_Notice_Unknown_Dark_Web_EN-GB.md) |
 | Risk notice / Aviso de risco | 🇧🇷 Português | [Aviso_de_Risco_Desconhecido_Dark_Web_PT-BR.md](Aviso_de_Risco_Desconhecido_Dark_Web_PT-BR.md) |
 

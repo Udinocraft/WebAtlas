@@ -1,5 +1,7 @@
 [🌐 WebAtlas](../../../README.md) › [Dark Web](../../README.md) › [Illegal Markets](..) › DARK-012-AccMarket
 
+<p align="center"><img src="../../../assets/logos/dark/DARK-012.png" alt="AccMarket" height="80"></p>
+
 # AccMarket
 
 ![Risk: RED · Extreme risk](https://img.shields.io/badge/Risk-RED%20%C2%B7%20Extreme%20risk-dc2626?style=for-the-badge) ![DARK-012](https://img.shields.io/badge/ID-DARK--012-111827?style=for-the-badge)

@@ -1,5 +1,7 @@
 [🌐 WebAtlas](../../../README.md) › [Dark Web](../../README.md) › [Illegal Markets](..) › DARK-006-DCconnectionUK
 
+<p align="center"><img src="../../../assets/logos/dark/DARK-006.png" alt="DCdutchconnectionUK" height="80"></p>
+
 # DCdutchconnectionUK
 
 ![Risk: RED · Extreme risk](https://img.shields.io/badge/Risk-RED%20%C2%B7%20Extreme%20risk-dc2626?style=for-the-badge) ![DARK-006](https://img.shields.io/badge/ID-DARK--006-111827?style=for-the-badge)

@@ -1,5 +1,7 @@
 [🌐 WebAtlas](../../../README.md) › [Dark Web](../../README.md) › [Illegal Markets](..) › DARK-009-420Prime
 
+<p align="center"><img src="../../../assets/logos/dark/DARK-009.png" alt="420Prime" height="80"></p>
+
 # 420Prime
 
 ![Risk: RED · Extreme risk](https://img.shields.io/badge/Risk-RED%20%C2%B7%20Extreme%20risk-dc2626?style=for-the-badge) ![DARK-009](https://img.shields.io/badge/ID-DARK--009-111827?style=for-the-badge)

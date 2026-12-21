@@ -1,5 +1,7 @@
 [🌐 WebAtlas](../../../README.md) › [Dark Web](../../README.md) › [Illegal Markets](..) › DARK-038-Torzon-Market
 
+<p align="center"><img src="../../../assets/logos/dark/DARK-038.png" alt="TorzonMarket" height="80"></p>
+
 # TorzonMarket
 
 ![Risk: UNDER REVIEW · Yellow or red (red conduct)](https://img.shields.io/badge/Risk-UNDER%20REVIEW%20%C2%B7%20Yellow%20or%20red%20%28red%20conduct%29-ea580c?style=for-the-badge) ![DARK-038](https://img.shields.io/badge/ID-DARK--038-111827?style=for-the-badge)

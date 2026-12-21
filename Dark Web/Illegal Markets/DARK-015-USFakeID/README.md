@@ -1,5 +1,7 @@
 [🌐 WebAtlas](../../../README.md) › [Dark Web](../../README.md) › [Illegal Markets](..) › DARK-015-USFakeID
 
+<p align="center"><img src="../../../assets/logos/dark/DARK-015.png" alt="USFakeID" height="80"></p>
+
 # USFakeID
 
 ![Risk: RED · Extreme risk](https://img.shields.io/badge/Risk-RED%20%C2%B7%20Extreme%20risk-dc2626?style=for-the-badge) ![DARK-015](https://img.shields.io/badge/ID-DARK--015-111827?style=for-the-badge)

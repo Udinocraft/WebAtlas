@@ -1,5 +1,7 @@
 [🌐 WebAtlas](../../../README.md) › [Dark Web](../../README.md) › [Illegal Markets](..) › DARK-040-BriansClub
 
+<p align="center"><img src="../../../assets/logos/dark/DARK-040.png" alt="BriansClub" height="80"></p>
+
 # BriansClub
 
 ![Risk: RED · Extreme risk](https://img.shields.io/badge/Risk-RED%20%C2%B7%20Extreme%20risk-dc2626?style=for-the-badge) ![DARK-040](https://img.shields.io/badge/ID-DARK--040-111827?style=for-the-badge)

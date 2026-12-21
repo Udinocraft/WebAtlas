@@ -1,5 +1,7 @@
 [🌐 WebAtlas](../../../README.md) › [Dark Web](../../README.md) › [Bitcoin & Cryptocurrency](..) › DARK-004-OnionWallet
 
+<p align="center"><img src="../../../assets/logos/dark/DARK-004.png" alt="OnionWallet" height="80"></p>
+
 # OnionWallet
 
 ![Risk: UNKNOWN · Not assessed](https://img.shields.io/badge/Risk-UNKNOWN%20%C2%B7%20Not%20assessed-6b7280?style=for-the-badge) ![DARK-004](https://img.shields.io/badge/ID-DARK--004-111827?style=for-the-badge)
@@ -21,6 +23,8 @@
 
 | Document / Documento | Language / Idioma | Link |
 |---|---|---|
+| Site documentation / Documentação do site | 🇬🇧 English | [Documentation_OnionWallet_EN-GB.md](Documentation_OnionWallet_EN-GB.md) |
+| Site documentation / Documentação do site | 🇧🇷 Português | [Documentacao_OnionWallet_PT-BR.md](Documentacao_OnionWallet_PT-BR.md) |
 | Risk notice / Aviso de risco | 🇬🇧 English | [Risk_Notice_Unknown_Dark_Web_EN-GB.md](Risk_Notice_Unknown_Dark_Web_EN-GB.md) |
 | Risk notice / Aviso de risco | 🇧🇷 Português | [Aviso_de_Risco_Desconhecido_Dark_Web_PT-BR.md](Aviso_de_Risco_Desconhecido_Dark_Web_PT-BR.md) |
 

@@ -1,5 +1,7 @@
 [🌐 WebAtlas](../../../README.md) › [Dark Web](../../README.md) › [Bitcoin & Cryptocurrency](..) › DARK-003-MixaBit
 
+<p align="center"><img src="../../../assets/logos/dark/DARK-003.png" alt="MixaBit" height="80"></p>
+
 # MixaBit
 
 ![Risk: YELLOW · Moderate risk](https://img.shields.io/badge/Risk-YELLOW%20%C2%B7%20Moderate%20risk-eab308?style=for-the-badge) ![DARK-003](https://img.shields.io/badge/ID-DARK--003-111827?style=for-the-badge)
@@ -21,6 +23,8 @@
 
 | Document / Documento | Language / Idioma | Link |
 |---|---|---|
+| Site documentation / Documentação do site | 🇬🇧 English | [Documentation_MixaBit_EN-GB.md](Documentation_MixaBit_EN-GB.md) |
+| Site documentation / Documentação do site | 🇧🇷 Português | [Documentacao_MixaBit_PT-BR.md](Documentacao_MixaBit_PT-BR.md) |
 | Risk notice / Aviso de risco | 🇬🇧 English | [Risk_Notice_Yellow_Dark_Web_EN-GB.md](Risk_Notice_Yellow_Dark_Web_EN-GB.md) |
 | Risk notice / Aviso de risco | 🇧🇷 Português | [Aviso_de_Risco_Amarelo_Dark_Web_PT-BR.md](Aviso_de_Risco_Amarelo_Dark_Web_PT-BR.md) |
 
