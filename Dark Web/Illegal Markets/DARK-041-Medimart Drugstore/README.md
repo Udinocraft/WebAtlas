@@ -1,5 +1,7 @@
 [🌐 WebAtlas](../../../README.md) › [Dark Web](../../README.md) › [Illegal Markets](..) › DARK-041-Medimart Drugstore
 
+<p align="center"><img src="../../../assets/logos/dark/DARK-041.png" alt="MediMart Drugstore" height="80"></p>
+
 # MediMart Drugstore
 
 ![Risk: RED · Extreme risk](https://img.shields.io/badge/Risk-RED%20%C2%B7%20Extreme%20risk-dc2626?style=for-the-badge) ![DARK-041](https://img.shields.io/badge/ID-DARK--041-111827?style=for-the-badge)

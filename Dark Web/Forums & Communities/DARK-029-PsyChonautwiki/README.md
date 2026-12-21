@@ -1,5 +1,7 @@
 [🌐 WebAtlas](../../../README.md) › [Dark Web](../../README.md) › [Forums & Communities](..) › DARK-029-PsyChonautwiki
 
+<p align="center"><img src="../../../assets/logos/dark/DARK-029.png" alt="PsychonautWiki" height="80"></p>
+
 # PsychonautWiki
 
 ![Risk: GREEN · Low risk](https://img.shields.io/badge/Risk-GREEN%20%C2%B7%20Low%20risk-16a34a?style=for-the-badge) ![DARK-029](https://img.shields.io/badge/ID-DARK--029-111827?style=for-the-badge)
@@ -21,6 +23,8 @@
 
 | Document / Documento | Language / Idioma | Link |
 |---|---|---|
+| Site documentation / Documentação do site | 🇬🇧 English | [Documentation_PsychonautWiki_EN-GB.md](Documentation_PsychonautWiki_EN-GB.md) |
+| Site documentation / Documentação do site | 🇧🇷 Português | [Documentacao_PsychonautWiki_PT-BR.md](Documentacao_PsychonautWiki_PT-BR.md) |
 | Risk notice / Aviso de risco | 🇬🇧 English | [Risk_Notice_Green_Dark_Web_EN-GB.md](Risk_Notice_Green_Dark_Web_EN-GB.md) |
 | Risk notice / Aviso de risco | 🇧🇷 Português | [Aviso_de_Risco_Verde_Dark_Web_PT-BR.md](Aviso_de_Risco_Verde_Dark_Web_PT-BR.md) |
 

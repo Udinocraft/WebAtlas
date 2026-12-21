@@ -1,5 +1,7 @@
 [🌐 WebAtlas](../../../README.md) › [Dark Web](../../README.md) › [Illegal Markets](..) › DARK-017-UK Guns and Ammo Store
 
+<p align="center"><img src="../../../assets/logos/dark/DARK-017.png" alt="Guns and Ammo Store" height="80"></p>
+
 # Guns and Ammo Store
 
 ![Risk: RED · Extreme risk](https://img.shields.io/badge/Risk-RED%20%C2%B7%20Extreme%20risk-dc2626?style=for-the-badge) ![DARK-017](https://img.shields.io/badge/ID-DARK--017-111827?style=for-the-badge)

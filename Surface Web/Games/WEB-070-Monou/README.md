@@ -1,5 +1,7 @@
 [🌐 WebAtlas](../../../README.md) › [Surface Web](../../README.md) › [Games](..) › WEB-070-Monou
 
+<p align="center"><img src="../../../assets/logos/surface/WEB-070.png" alt="Monou" height="80"></p>
+
 # Monou
 
 ![WEB-070](https://img.shields.io/badge/ID-WEB--070-1d4ed8?style=for-the-badge) ![Surface Web](https://img.shields.io/badge/Surface%20Web-Games-2563eb?style=for-the-badge)
@@ -8,13 +10,20 @@
 |---|---|---|
 | **ID** | `WEB-070` | `WEB-070` |
 | **Category / Categoria** | Games | Jogos |
-| **Website** | `—` | `—` |
+| **Website** | `monou.gg` | `monou.gg` |
 | **Country / País** | 🇲🇽 Mexico | 🇲🇽 México |
 | **Description / Descrição** | Portal of free online games. | Portal de jogos online gratuitos. |
 
 > [!NOTE]
 > The country reflects the organisation's institutional origin, not the location of its servers.  
 > O país reflete a origem institucional da organização, não a localização dos servidores.
+
+## 📘 Documentation · Documentação
+
+| Language / Idioma | Document / Documento |
+|---|---|
+| 🇬🇧 English (UK) | [Documentation_Monou_EN-GB.md](Documentation_Monou_EN-GB.md) |
+| 🇧🇷 Português (Brasil) | [Documentacao_Monou_PT-BR.md](Documentacao_Monou_PT-BR.md) |
 
 ## 🗂️ Evidence · Evidências
 
@@ -25,4 +34,4 @@
 
 ---
 
-<sub>WebAtlas · Surface Web catalogue v1.2 · Catálogo da Surface Web v1.2</sub>
+<sub>WebAtlas · Surface Web catalogue v1.4 · Catálogo da Surface Web v1.4 · Symbol: [assets/logos/surface](../../../assets/logos/surface/WEB-070.png)</sub>

@@ -6,7 +6,7 @@
 
 [![Project](https://img.shields.io/badge/Project-WebAtlas-2563eb?style=for-the-badge)](https://github.com/Udinocraft/WebAtlas)
 [![Focus](https://img.shields.io/badge/Focus-Cybersecurity-111827?style=for-the-badge)](https://github.com/Udinocraft)
-[![Version](https://img.shields.io/badge/Version-1.3-eab308?style=for-the-badge)](Updates/1.3)
+[![Version](https://img.shields.io/badge/Version-1.4-eab308?style=for-the-badge)](Updates/1.4)
 [![Status](https://img.shields.io/badge/Status-Active%20Development-eab308?style=for-the-badge)](#10-desenvolvimento-do-projeto)
 
 [![Surface Web](https://img.shields.io/badge/Surface%20Web-81%20sites%20%C2%B7%2014%20categories-1d4ed8?style=flat-square)](Surface%20Web/README.md)
@@ -26,12 +26,13 @@
 
 <table>
 <tr>
-<td align="center" width="16%"><h2>124</h2>sites documentados<br><sub>documented sites</sub></td>
-<td align="center" width="16%"><h2>20</h2>categorias<br><sub>categories</sub></td>
-<td align="center" width="16%"><h2>16</h2>países<br><sub>countries</sub></td>
-<td align="center" width="16%"><h2>104</h2>avisos e relatórios de risco<br><sub>risk notices &amp; reports</sub></td>
-<td align="center" width="16%"><h2>4</h2>versões<br><sub>versions (1.0 → 1.3)</sub></td>
-<td align="center" width="16%"><h2>0</h2>endereços .onion<br><sub>.onion addresses</sub></td>
+<td align="center" width="14%"><h2>124</h2>sites documentados<br><sub>documented sites</sub></td>
+<td align="center" width="14%"><h2>20</h2>categorias<br><sub>categories</sub></td>
+<td align="center" width="14%"><h2>16</h2>países<br><sub>countries</sub></td>
+<td align="center" width="14%"><h2>212</h2>documentações de sites<br><sub>site documentation files</sub></td>
+<td align="center" width="14%"><h2>108</h2>avisos e relatórios de risco<br><sub>risk notices &amp; reports</sub></td>
+<td align="center" width="14%"><h2>5</h2>versões<br><sub>versions (1.0 → 1.4)</sub></td>
+<td align="center" width="14%"><h2>0</h2>endereços .onion<br><sub>.onion addresses</sub></td>
 </tr>
 </table>
 
@@ -106,7 +107,7 @@ A pesquisa é dividida em dois ambientes principais:
 | 🌍 **Surface Web** | Navegação convencional | **81** | **14** | [Surface Web/README.md](Surface%20Web/README.md) |
 | 🧅 **Dark Web** | Redes de acesso especializado, como a rede Tor | **43** | **6** | [Dark Web/README.md](Dark%20Web/README.md) |
 
-Cada serviço documentado recebe um identificador próprio, seguindo os padrões `WEB-XXX` ou `DARK-XXX`, com numeração global e única. Esses identificadores facilitam a organização dos registros e sua referência nos relatórios e mapas. **Cada pasta de registro possui agora um `README.md`** com a ficha do serviço, o nível de risco, os documentos e as evidências disponíveis.
+Cada serviço documentado recebe um identificador próprio, seguindo os padrões `WEB-XXX` ou `DARK-XXX`, com numeração global e única. Esses identificadores facilitam a organização dos registros e sua referência nos relatórios e mapas. **Cada pasta de registro possui agora um `README.md`** com a ficha do serviço, o nível de risco, os documentos e as evidências disponíveis. **A partir da versão 1.4**, todos os 81 sites da Surface Web e os 27 sites da Dark Web que ainda não tinham relatório individual também têm **documentação própria** (PT-BR e EN-GB) na sua pasta, e cada ficha exibe o **símbolo** do site.
 
 ### 2.1 Surface Web
 
@@ -129,6 +130,9 @@ A documentação da Surface Web está organizada em 14 categorias:
 | [Games](Surface%20Web/Games) | Plataformas e serviços de jogos | 4 |
 | [Banks](Surface%20Web/Banks) | Instituições bancárias e serviços financeiros | 11 |
 | | **Total** | **81** |
+
+> [!NOTE]
+> **Novo na 1.4:** cada site da Surface Web tem documentação própria (`Documentacao_<Site>_PT-BR.md` e `Documentation_<Site>_EN-GB.md`) e o seu **símbolo oficial** ([`assets/logos/surface`](assets/logos/surface)). Veja o [relatório da Surface Web v1.4](Updates/1.4/Reports/Relatorio_Surface_Web_v1.4_PT-BR.md).
 
 ```mermaid
 pie showData
@@ -182,6 +186,8 @@ A partir da versão 1.3, a documentação da Dark Web recebeu uma expansão dedi
 | | **Total** | **43** | **11** | **10** | **17** | **3** | **2** |
 
 O catálogo completo, com nível de risco, descrição e links para os documentos de cada site, está em **[Dark Web/README.md](Dark%20Web/README.md)**.
+
+Na versão 1.4, os **27 sites** que ainda não tinham relatório individual receberam documentação própria: 25 sites verdes, amarelos, desconhecidos ou sem classificação ganharam uma documentação do site, e **Bipharma** (DARK-010) e **USAcitizenship** (DARK-014), de nível vermelho, ganharam relatórios de risco elaborados sem acessar os sites.
 
 > [!CAUTION]
 > Os endereços `.onion` são **intencionalmente omitidos** do repositório. O objetivo é documentar e analisar os ambientes, não facilitar o acesso a serviços potencialmente perigosos ou atividades ilegais.
@@ -251,6 +257,7 @@ As reavaliações podem considerar alterações no funcionamento ou finalidade d
 | 1.0 | 2 nov 2026 | Classificação inicial de 30 sites: 11 🔴, 8 🟡, 7 🟢 e 4 ⚪ |
 | 1.1 | 6 nov 2026 | Reavaliação nº 1: **Bipharma** passou de ⚪ desconhecido para 🔴 vermelho |
 | 1.3 | 10 dez 2026 | 13 sites adicionados (DARK-031 a DARK-043); TorzonMarket 🟠 em análise; AirVPN ⚫ sem classificação |
+| 1.4 | 21 dez 2026 | Nenhum nível alterado; recomendada a reavaliação de **Cebulka**, **Breaking Bad** e **Tenebris** rumo ao 🔴 vermelho (ver [relatório de símbolos e correções](Updates/1.4/Reports/Relatorio_Simbolos_e_Correcoes_v1.4_PT-BR.md)) |
 
 > [!TIP]
 > Uma alteração de classificação não significa necessariamente que o serviço tenha mudado. Ela também pode representar uma mudança na qualidade ou quantidade das evidências disponíveis. Os avisos emitidos em um nível anterior trazem agora uma **nota de atualização de status** indicando o nível atual.
@@ -279,8 +286,10 @@ Todos os relatórios, avisos de risco, relatórios individuais e documentações
 | Tipo de documento | Onde fica | Documentos |
 |---|---|:---:|
 | 🚦 Avisos de risco (verde, amarelo, desconhecido, vermelho) | `Dark Web/<categoria>/DARK-XXX-*/` | 72 |
-| 🔴 Relatórios de risco individuais | `Dark Web/<categoria>/DARK-XXX-*/` | 32 |
-| 📊 Relatórios consolidados e reavaliações | [`Reports/`](Reports) e [`Updates/`](Updates) | 20 |
+| 🔴 Relatórios de risco individuais | `Dark Web/<categoria>/DARK-XXX-*/` | 36 |
+| 📘 Documentação própria dos sites da Surface Web (v1.4) | `Surface Web/<categoria>/WEB-XXX-*/` | 162 |
+| 📘 Documentação própria dos sites da Dark Web (v1.4) | `Dark Web/<categoria>/DARK-XXX-*/` | 50 |
+| 📊 Relatórios consolidados e reavaliações | [`Reports/`](Reports) e [`Updates/`](Updates) | 24 |
 | 🧰 Documentação das ferramentas | [`Tools/`](Tools) | 14 |
 
 Cada documento convertido inclui:
@@ -298,6 +307,8 @@ As capturas de evidências (`html.pdf`, `screenshots.pdf`) e os mapas permanecem
 
 | Documento | 🇧🇷 Português | 🇬🇧 English |
 |---|---|---|
+| Relatório da Surface Web · v1.4 | [Relatorio_Surface_Web_v1.4_PT-BR.md](Updates/1.4/Reports/Relatorio_Surface_Web_v1.4_PT-BR.md) | [Surface_Web_Report_v1.4_EN-GB.md](Updates/1.4/Reports/Surface_Web_Report_v1.4_EN-GB.md) |
+| Relatório de símbolos e correções · v1.4 | [Relatorio_Simbolos_e_Correcoes_v1.4_PT-BR.md](Updates/1.4/Reports/Relatorio_Simbolos_e_Correcoes_v1.4_PT-BR.md) | [Symbols_and_Corrections_Report_v1.4_EN-GB.md](Updates/1.4/Reports/Symbols_and_Corrections_Report_v1.4_EN-GB.md) |
 | Relatório consolidado da Dark Web · v1.3 | [Relatorio_Dark_Web_v1.3_PT-BR.md](Updates/1.3/Dark%20Web%20Documentation/Relatorio_Dark_Web_v1.3_PT-BR.md) | [Dark_Web_Report_v1.3_EN-GB.md](Updates/1.3/Dark%20Web%20Documentation/Dark_Web_Report_v1.3_EN-GB.md) |
 | Relatório da Surface Web · v1.2 | [Relatorio_Surface_Web_v1.2_PT-BR.md](Updates/1.2/Surface%20Web%20Documentation/Relatorio_Surface_Web_v1.2_PT-BR.md) | [Surface_Web_Report_v1.2_EN-GB.md](Updates/1.2/Surface%20Web%20Documentation/Surface_Web_Report_v1.2_EN-GB.md) |
 | Relatório de países · v1.2 | [Relatorio_Paises_Surface_Web_v1.2_PT-BR.md](Updates/1.2/Countries/Relatorio_Paises_Surface_Web_v1.2_PT-BR.md) | [Surface_Web_Countries_Report_v1.2_EN-GB.md](Updates/1.2/Countries/Surface_Web_Countries_Report_v1.2_EN-GB.md) |
@@ -374,27 +385,29 @@ flowchart LR
 
 As relações entre serviços somente são representadas quando existem evidências que as sustentem. Uma simples menção ou referência não comprova propriedade ou conexão técnica.
 
-### 8.1 Mapa completo · v1.3
+### 8.1 Mapa completo · v1.4
 
 <p align="center">
-  <a href="Updates/1.3/Map/Complete%20Map/Complete_Web_Map_Surface_Dark_v1.3_EN-GB_A4.pdf"><img src="assets/maps/complete-web-map-v1.3.png" alt="Mapa completo do WebAtlas v1.3: Surface Web (81 sites) e Dark Web (43 sites)" width="100%"></a>
+  <a href="Updates/1.4/Map/Complete%20Map/Mapa_Completo_Surface_Dark_v1.4_PT-BR_A4.pdf"><img src="assets/maps/complete-web-map-v1.4.png" alt="Mapa completo do WebAtlas v1.4: Surface Web (81 sites, com símbolos oficiais) e Dark Web (43 sites)" width="100%"></a>
 </p>
 
-📥 [Mapa completo Surface Web + Dark Web (PT-BR)](Updates/1.3/Map/Complete%20Map/Mapa_Completo_Surface_Dark_v1.3_PT-BR_A4.pdf) · [Complete Web Map (EN-GB)](Updates/1.3/Map/Complete%20Map/Complete_Web_Map_Surface_Dark_v1.3_EN-GB_A4.pdf)
+📥 [Mapa completo Surface Web + Dark Web (PT-BR)](Updates/1.4/Map/Complete%20Map/Mapa_Completo_Surface_Dark_v1.4_PT-BR_A4.pdf) · [Complete Web Map (EN-GB)](Updates/1.4/Map/Complete%20Map/Complete_Web_Map_Surface_Dark_v1.4_EN-GB_A4.pdf) · Versão anterior: [v1.3](Updates/1.3/Map/Complete%20Map)
+
+Na versão 1.4, os monogramas da Surface Web foram substituídos pelos **símbolos oficiais** de cada site; a Dark Web mantém os símbolos ilustrativos, com a barra de risco sob cada um.
 
 ### 8.2 Mapas por ambiente
 
 <table>
 <tr>
-<th width="50%">🌍 Surface Web · v1.2</th>
+<th width="50%">🌍 Surface Web · v1.4</th>
 <th width="50%">🧅 Dark Web · v1.3</th>
 </tr>
 <tr>
-<td><a href="Updates/1.2/Maps/Surface%20Web%20Map/Surface_Web_Map_v1.2_EN-GB_A4.pdf"><img src="assets/maps/surface-web-map-v1.2-overview.png" alt="Mapa da Surface Web v1.2"></a></td>
+<td><a href="Updates/1.4/Map/Surface%20Map/Mapa_Surface_Web_v1.4_PT-BR_A4.pdf"><img src="assets/maps/surface-web-map-v1.4-overview.png" alt="Mapa da Surface Web v1.4, com os símbolos oficiais"></a></td>
 <td><a href="Updates/1.3/Map/Dark%20Web%20Map/Dark_Web_Map_v1.3_EN-GB_A4.pdf"><img src="assets/maps/dark-web-map-v1.3-overview.png" alt="Mapa da Dark Web v1.3"></a></td>
 </tr>
 <tr>
-<td align="center">📥 <a href="Updates/1.2/Maps/Surface%20Web%20Map/Mapa_Surface_Web_v1.2_PT-BR_A4.pdf">PT-BR</a> · <a href="Updates/1.2/Maps/Surface%20Web%20Map/Surface_Web_Map_v1.2_EN-GB_A4.pdf">EN-GB</a></td>
+<td align="center">📥 <a href="Updates/1.4/Map/Surface%20Map/Mapa_Surface_Web_v1.4_PT-BR_A4.pdf">PT-BR</a> · <a href="Updates/1.4/Map/Surface%20Map/Surface_Web_Map_v1.4_EN-GB_A4.pdf">EN-GB</a> · <a href="Updates/1.2/Maps/Surface%20Web%20Map">v1.2</a></td>
 <td align="center">📥 <a href="Updates/1.3/Map/Dark%20Web%20Map/Mapa_Dark_Web_v1.3_PT-BR_A4.pdf">PT-BR</a> · <a href="Updates/1.3/Map/Dark%20Web%20Map/Dark_Web_Map_v1.3_EN-GB_A4.pdf">EN-GB</a></td>
 </tr>
 </table>
@@ -434,6 +447,7 @@ timeline
     1.1 · 6 nov 2026 : Reavaliação nº 1 : Bipharma ⚪ → 🔴 : Mapas e relatórios atualizados
     1.2 · 23 nov 2026 : Surface Web com 81 sites e 14 categorias : Classificação geográfica (16 países) : Categoria Banks
     1.3 · 10 dez 2026 : Dark Web com 43 sites : Relatório consolidado : Novos mapas completos
+    1.4 · 21 dez 2026 : Documentação própria dos 81 sites da Surface Web : Símbolos oficiais : Documentação dos sites da Dark Web : Mapas 1.4
 ```
 
 ### 9.1 Histórico de versões
@@ -444,6 +458,7 @@ timeline
 | [1.1](Updates/1.1) | Atualizações de mapas, relatórios e reavaliações da Dark Web | [Relatórios](Updates/1.1/Reports) · [Reavaliações](Updates/1.1/Dark%20Web%20Reviews/Reviews-PT.md) · [Mapas](Updates/1.1/Maps) |
 | [1.2](Updates/1.2) | Expansão da Surface Web, classificação geográfica e novos mapas | [Relatório](Updates/1.2/Surface%20Web%20Documentation/Relatorio_Surface_Web_v1.2_PT-BR.md) · [Países](Updates/1.2/Countries/Relatorio_Paises_Surface_Web_v1.2_PT-BR.md) · [Mapas](Updates/1.2/Maps) |
 | [1.3](Updates/1.3) | Expansão da documentação da Dark Web e atualização dos mapas completos | [Relatório](Updates/1.3/Dark%20Web%20Documentation/Relatorio_Dark_Web_v1.3_PT-BR.md) · [Mapas](Updates/1.3/Map) |
+| [1.4](Updates/1.4) | Documentação própria de cada site, símbolos oficiais da Surface Web e novos mapas | [Relatórios](Updates/1.4/Reports) · [Mapa da Surface Web](Updates/1.4/Map/Surface%20Map) · [Mapa completo](Updates/1.4/Map/Complete%20Map) |
 
 ### 9.2 Objetivo do versionamento
 
@@ -470,9 +485,11 @@ O WebAtlas é desenvolvido de maneira independente, por meio de pesquisa, organi
 | Categorias da Dark Web | 6 |
 | Países associados (Surface Web) | 16 |
 | Avisos de risco | 36 sites · 72 documentos (PT + EN) |
-| Relatórios de risco individuais | 16 sites · 32 documentos (PT + EN) |
-| Versão atual | 1.3 |
-| Histórico de versões | 1.0, 1.1, 1.2 e 1.3 |
+| Relatórios de risco individuais | 18 sites · 36 documentos (PT + EN) |
+| Documentação própria dos sites | 106 sites · 212 documentos (PT + EN) |
+| Símbolos | 81 oficiais (Surface Web) · 43 ilustrativos (Dark Web) |
+| Versão atual | 1.4 |
+| Histórico de versões | 1.0, 1.1, 1.2, 1.3 e 1.4 |
 | Idiomas | PT-BR e EN-GB |
 | Formato dos documentos | Markdown (GitHub) |
 | Mapas | Físicos e digitais |
@@ -484,7 +501,10 @@ Os números representam a estrutura documentada e podem mudar conforme o projeto
 ```text
 WebAtlas/
 │
-├── assets/                         # Banner e prévias dos mapas usadas neste README
+├── assets/                         # Banner, prévias dos mapas e símbolos
+│   ├── logos/
+│   │   ├── surface/                # 81 símbolos oficiais (PNG + SVG) e sources.json
+│   │   └── dark/                   # 43 símbolos ilustrativos (mapa 1.3)
 │   └── maps/
 │
 ├── Dark Web/
@@ -492,6 +512,8 @@ WebAtlas/
 │   ├── Bitcoin & Cryptocurrency/
 │   │   └── DARK-001-Dark Mixer/
 │   │       ├── README.md           # Ficha do site
+│   │       ├── Documentation_Dark_Mixer_EN-GB.md   # Documentação própria (v1.4)
+│   │       ├── Documentacao_Dark_Mixer_PT-BR.md
 │   │       ├── Risk_Notice_Yellow_Dark_Web_EN-GB.md
 │   │       ├── Aviso_de_Risco_Amarelo_Dark_Web_PT-BR.md
 │   │       ├── html.pdf            # Evidência
@@ -507,7 +529,7 @@ WebAtlas/
 │   ├── Banks/ · Betting/ · Communities/ · Development-Technology/
 │   ├── Games/ · Government/ · Intelligence-Investigation/ · Knowledge/
 │   ├── News/ · Operating-Systems/ · Social-Networks/ · Sports/
-│   └── Video-Plataforms/ · Web-Portals/      # Cada WEB-XXX com README.md
+│   └── Video-Plataforms/ · Web-Portals/      # Cada WEB-XXX com README.md e documentação EN/PT
 │
 ├── Map/
 │   ├── Digital-Map/                # Mapas digitais (PDF)
@@ -522,6 +544,9 @@ WebAtlas/
 │
 ├── Updates/                        # Histórico versionado
 │   ├── 1.0/ · 1.1/ · 1.2/ · 1.3/
+│   └── 1.4/
+│       ├── Map/                    # Surface Map/ · Complete Map/
+│       └── Reports/                # Relatórios da Surface Web v1.4
 │
 └── README.md
 ```
@@ -530,8 +555,12 @@ WebAtlas/
 
 O WebAtlas é um projeto em desenvolvimento contínuo. Possíveis etapas futuras incluem:
 
-- [ ] Expansão da documentação da Surface Web.
-- [ ] Expansão da documentação da Dark Web.
+- [x] Documentação própria de cada site da Surface Web (v1.4).
+- [x] Documentação própria dos sites da Dark Web sem relatório individual (v1.4).
+- [x] Símbolos oficiais da Surface Web nos mapas e fichas (v1.4).
+- [ ] Nova captura das evidências com divergências (WEB-027, WEB-032, WEB-037, WEB-039 e WEB-077).
+- [ ] Reavaliação de Cebulka, Breaking Bad e Tenebris (indícios de nível vermelho).
+- [ ] Ocultar os endereços `.onion` visíveis nos PDFs de evidência da Dark Web.
 - [ ] Inclusão de novos serviços e categorias.
 - [ ] Conclusão da análise do TorzonMarket e aviso de risco para o AirVPN.
 - [ ] Novas reavaliações dos níveis de risco.
@@ -641,7 +670,7 @@ The research is divided into two main environments:
 | 🌍 **Surface Web** | Conventional web browsing | **81** | **14** | [Surface Web/README.md](Surface%20Web/README.md) |
 | 🧅 **Dark Web** | Specialised access networks, such as Tor | **43** | **6** | [Dark Web/README.md](Dark%20Web/README.md) |
 
-Each documented service receives an individual identifier, following the `WEB-XXX` or `DARK-XXX` format, with single global numbering. **Every record folder now has its own `README.md`** with the service profile, risk level, documents and available evidence.
+Each documented service receives an individual identifier, following the `WEB-XXX` or `DARK-XXX` format, with single global numbering. **Every record folder now has its own `README.md`** with the service profile, risk level, documents and available evidence. **Since version 1.4**, all 81 Surface Web sites and the 27 Dark Web sites that had no individual report also have their **own documentation** (EN-GB and PT-BR) in their folder, and every profile shows the site's **symbol**.
 
 ### 2.1 Surface Web
 
@@ -664,6 +693,9 @@ Surface Web documentation is organised into 14 categories:
 | [Games](Surface%20Web/Games) | Gaming platforms and services | 4 |
 | [Banks](Surface%20Web/Banks) | Banking institutions and financial services | 11 |
 | | **Total** | **81** |
+
+> [!NOTE]
+> **New in 1.4:** every Surface Web site has its own documentation (`Documentation_<Site>_EN-GB.md` and `Documentacao_<Site>_PT-BR.md`) and its **official symbol** ([`assets/logos/surface`](assets/logos/surface)). See the [Surface Web report v1.4](Updates/1.4/Reports/Surface_Web_Report_v1.4_EN-GB.md).
 
 ### 2.2 Geographical Classification
 
@@ -698,6 +730,8 @@ From version 1.3 onwards, Dark Web documentation has received a dedicated expans
 | | **Total** | **43** | **11** | **10** | **17** | **3** | **2** |
 
 The full catalogue, with risk level, description and links to each site's documents, is in **[Dark Web/README.md](Dark%20Web/README.md)**.
+
+In version 1.4 the **27 sites** that still had no individual report received their own documentation: 25 green, yellow, unknown or unrated sites gained a site documentation, and the red-level **Bipharma** (DARK-010) and **USAcitizenship** (DARK-014) gained risk reports prepared without accessing the sites.
 
 > [!CAUTION]
 > `.onion` addresses are **intentionally omitted** from the repository. The purpose is to document and analyse these environments, not to facilitate access to potentially dangerous services or illegal activities.
@@ -767,6 +801,7 @@ Reassessments may consider changes in a service's operation or purpose, newly av
 | 1.0 | 2 Nov 2026 | Initial classification of 30 sites: 11 🔴, 8 🟡, 7 🟢 and 4 ⚪ |
 | 1.1 | 6 Nov 2026 | Reassessment no. 1: **Bipharma** moved from ⚪ unknown to 🔴 red |
 | 1.3 | 10 Dec 2026 | 13 sites added (DARK-031 to DARK-043); TorzonMarket 🟠 under review; AirVPN ⚫ unrated |
+| 1.4 | 21 Dec 2026 | No level changed; reassessment of **Cebulka**, **Breaking Bad** and **Tenebris** towards 🔴 red recommended (see the [symbols and corrections report](Updates/1.4/Reports/Symbols_and_Corrections_Report_v1.4_EN-GB.md)) |
 
 > [!TIP]
 > A classification change does not necessarily mean that the service itself has changed; it may also reflect the quality or quantity of available evidence. Notices issued at an earlier level now carry a **status update note** showing the current level.
@@ -795,8 +830,10 @@ All reports, risk notices, individual risk reports and tool documentation have b
 | Document type | Location | Documents |
 |---|---|:---:|
 | 🚦 Risk notices (green, yellow, unknown, red) | `Dark Web/<category>/DARK-XXX-*/` | 72 |
-| 🔴 Individual risk reports | `Dark Web/<category>/DARK-XXX-*/` | 32 |
-| 📊 Consolidated reports and reassessments | [`Reports/`](Reports) and [`Updates/`](Updates) | 20 |
+| 🔴 Individual risk reports | `Dark Web/<category>/DARK-XXX-*/` | 36 |
+| 📘 Surface Web site documentation (v1.4) | `Surface Web/<category>/WEB-XXX-*/` | 162 |
+| 📘 Dark Web site documentation (v1.4) | `Dark Web/<category>/DARK-XXX-*/` | 50 |
+| 📊 Consolidated reports and reassessments | [`Reports/`](Reports) and [`Updates/`](Updates) | 24 |
 | 🧰 Tool documentation | [`Tools/`](Tools) | 14 |
 
 Each converted document includes breadcrumb navigation, risk and identifier badges, a profile table (document type, site, category, current level and a link to the other language), GitHub alerts highlighting the risk level, figures extracted from the original PDFs, and, in risk notices, form fields **filled in** from the repository's records. Evidence captures (`html.pdf`, `screenshots.pdf`) and maps remain as PDFs because they are visual material.
@@ -805,6 +842,8 @@ Each converted document includes breadcrumb navigation, risk and identifier badg
 
 | Document | 🇬🇧 English | 🇧🇷 Português |
 |---|---|---|
+| Surface Web report · v1.4 | [Surface_Web_Report_v1.4_EN-GB.md](Updates/1.4/Reports/Surface_Web_Report_v1.4_EN-GB.md) | [Relatorio_Surface_Web_v1.4_PT-BR.md](Updates/1.4/Reports/Relatorio_Surface_Web_v1.4_PT-BR.md) |
+| Symbols and corrections report · v1.4 | [Symbols_and_Corrections_Report_v1.4_EN-GB.md](Updates/1.4/Reports/Symbols_and_Corrections_Report_v1.4_EN-GB.md) | [Relatorio_Simbolos_e_Correcoes_v1.4_PT-BR.md](Updates/1.4/Reports/Relatorio_Simbolos_e_Correcoes_v1.4_PT-BR.md) |
 | Consolidated Dark Web report · v1.3 | [Dark_Web_Report_v1.3_EN-GB.md](Updates/1.3/Dark%20Web%20Documentation/Dark_Web_Report_v1.3_EN-GB.md) | [Relatorio_Dark_Web_v1.3_PT-BR.md](Updates/1.3/Dark%20Web%20Documentation/Relatorio_Dark_Web_v1.3_PT-BR.md) |
 | Surface Web report · v1.2 | [Surface_Web_Report_v1.2_EN-GB.md](Updates/1.2/Surface%20Web%20Documentation/Surface_Web_Report_v1.2_EN-GB.md) | [Relatorio_Surface_Web_v1.2_PT-BR.md](Updates/1.2/Surface%20Web%20Documentation/Relatorio_Surface_Web_v1.2_PT-BR.md) |
 | Countries report · v1.2 | [Surface_Web_Countries_Report_v1.2_EN-GB.md](Updates/1.2/Countries/Surface_Web_Countries_Report_v1.2_EN-GB.md) | [Relatorio_Paises_Surface_Web_v1.2_PT-BR.md](Updates/1.2/Countries/Relatorio_Paises_Surface_Web_v1.2_PT-BR.md) |
@@ -864,19 +903,21 @@ flowchart LR
 
 Relationships between services are only represented when supported by evidence. A simple mention or reference does not prove ownership or a technical connection.
 
-### 8.1 Complete Map · v1.3
+### 8.1 Complete Map · v1.4
 
 <p align="center">
-  <a href="Updates/1.3/Map/Complete%20Map/Complete_Web_Map_Surface_Dark_v1.3_EN-GB_A4.pdf"><img src="assets/maps/complete-web-map-v1.3.png" alt="WebAtlas v1.3 complete map: Surface Web (81 sites) and Dark Web (43 sites)" width="100%"></a>
+  <a href="Updates/1.4/Map/Complete%20Map/Complete_Web_Map_Surface_Dark_v1.4_EN-GB_A4.pdf"><img src="assets/maps/complete-web-map-v1.4.png" alt="WebAtlas v1.4 complete map: Surface Web (81 sites, with official symbols) and Dark Web (43 sites)" width="100%"></a>
 </p>
 
-📥 [Complete Surface Web + Dark Web Map (PT-BR)](Updates/1.3/Map/Complete%20Map/Mapa_Completo_Surface_Dark_v1.3_PT-BR_A4.pdf) · [Complete Web Map (EN-GB)](Updates/1.3/Map/Complete%20Map/Complete_Web_Map_Surface_Dark_v1.3_EN-GB_A4.pdf)
+📥 [Complete Surface Web + Dark Web Map (PT-BR)](Updates/1.4/Map/Complete%20Map/Mapa_Completo_Surface_Dark_v1.4_PT-BR_A4.pdf) · [Complete Web Map (EN-GB)](Updates/1.4/Map/Complete%20Map/Complete_Web_Map_Surface_Dark_v1.4_EN-GB_A4.pdf) · Previous version: [v1.3](Updates/1.3/Map/Complete%20Map)
+
+In version 1.4 the Surface Web monograms were replaced by each site's **official symbol**; the Dark Web keeps its illustrative symbols, with the risk bar under each one.
 
 ### 8.2 Maps by Environment
 
-| 🌍 Surface Web · v1.2 | 🧅 Dark Web · v1.3 |
+| 🌍 Surface Web · v1.4 | 🧅 Dark Web · v1.3 |
 |---|---|
-| [Map (EN-GB)](Updates/1.2/Maps/Surface%20Web%20Map/Surface_Web_Map_v1.2_EN-GB_A4.pdf) · [Mapa (PT-BR)](Updates/1.2/Maps/Surface%20Web%20Map/Mapa_Surface_Web_v1.2_PT-BR_A4.pdf) | [Map (EN-GB)](Updates/1.3/Map/Dark%20Web%20Map/Dark_Web_Map_v1.3_EN-GB_A4.pdf) · [Mapa (PT-BR)](Updates/1.3/Map/Dark%20Web%20Map/Mapa_Dark_Web_v1.3_PT-BR_A4.pdf) |
+| [Map (EN-GB)](Updates/1.4/Map/Surface%20Map/Surface_Web_Map_v1.4_EN-GB_A4.pdf) · [Mapa (PT-BR)](Updates/1.4/Map/Surface%20Map/Mapa_Surface_Web_v1.4_PT-BR_A4.pdf) · [v1.2](Updates/1.2/Maps/Surface%20Web%20Map) | [Map (EN-GB)](Updates/1.3/Map/Dark%20Web%20Map/Dark_Web_Map_v1.3_EN-GB_A4.pdf) · [Mapa (PT-BR)](Updates/1.3/Map/Dark%20Web%20Map/Mapa_Dark_Web_v1.3_PT-BR_A4.pdf) |
 
 Previews of both maps, the Dark Web risk map and the hand-drawn physical maps are shown in [section 8 of the Portuguese version](#8-mapas-e-visualização). All maps: [digital maps](Map/Digital-Map) · [physical maps](Map/Physical-Map) · [map history by version](Updates).
 
@@ -891,6 +932,7 @@ timeline
     1.1 · 6 Nov 2026 : Reassessment no. 1 : Bipharma ⚪ → 🔴 : Updated maps and reports
     1.2 · 23 Nov 2026 : Surface Web with 81 sites and 14 categories : Geographical classification (16 countries) : Banks category
     1.3 · 10 Dec 2026 : Dark Web with 43 sites : Consolidated report : New complete maps
+    1.4 · 21 Dec 2026 : Own documentation for the 81 Surface Web sites : Official symbols : Dark Web site documentation : 1.4 maps
 ```
 
 ### 9.1 Version History
@@ -901,6 +943,7 @@ timeline
 | [1.1](Updates/1.1) | Updated maps, reports and Dark Web reassessments | [Reports](Updates/1.1/Reports) · [Reassessments](Updates/1.1/Dark%20Web%20Reviews/Reviews-ENG.md) · [Maps](Updates/1.1/Maps) |
 | [1.2](Updates/1.2) | Surface Web expansion, geographical classification and new maps | [Report](Updates/1.2/Surface%20Web%20Documentation/Surface_Web_Report_v1.2_EN-GB.md) · [Countries](Updates/1.2/Countries/Surface_Web_Countries_Report_v1.2_EN-GB.md) · [Maps](Updates/1.2/Maps) |
 | [1.3](Updates/1.3) | Expanded Dark Web documentation and updated complete maps | [Report](Updates/1.3/Dark%20Web%20Documentation/Dark_Web_Report_v1.3_EN-GB.md) · [Maps](Updates/1.3/Map) |
+| [1.4](Updates/1.4) | Own documentation for every site, official Surface Web symbols and new maps | [Reports](Updates/1.4/Reports) · [Surface Web map](Updates/1.4/Map/Surface%20Map) · [Complete map](Updates/1.4/Map/Complete%20Map) |
 
 ### 9.2 Purpose of Version Control
 
@@ -927,9 +970,11 @@ WebAtlas is independently developed through research, manual organisation, docum
 | Dark Web categories | 6 |
 | Associated countries (Surface Web) | 16 |
 | Risk notices | 36 sites · 72 documents (PT + EN) |
-| Individual risk reports | 16 sites · 32 documents (PT + EN) |
-| Current version | 1.3 |
-| Version history | 1.0, 1.1, 1.2 and 1.3 |
+| Individual risk reports | 18 sites · 36 documents (PT + EN) |
+| Site documentation | 106 sites · 212 documents (PT + EN) |
+| Symbols | 81 official (Surface Web) · 43 illustrative (Dark Web) |
+| Current version | 1.4 |
+| Version history | 1.0, 1.1, 1.2, 1.3 and 1.4 |
 | Languages | PT-BR and EN-GB |
 | Document format | Markdown (GitHub) |
 | Maps | Physical and digital |
@@ -942,20 +987,24 @@ The repository is organised to support navigation, maintenance and future expans
 
 | Folder | Contents |
 |---|---|
-| [`assets/`](assets) | Banner and map previews used in this README |
-| [`Dark Web/`](Dark%20Web/README.md) | 6 categories · 43 `DARK-XXX` folders, each with `README.md`, risk notices/reports (`.md`) and evidence (`.pdf`) |
-| [`Surface Web/`](Surface%20Web/README.md) | 14 categories · 81 `WEB-XXX` folders, each with `README.md` and evidence (`.pdf`) |
+| [`assets/`](assets) | Banner, map previews and symbols ([`logos/surface`](assets/logos/surface): 81 official · [`logos/dark`](assets/logos/dark): 43 illustrative) |
+| [`Dark Web/`](Dark%20Web/README.md) | 6 categories · 43 `DARK-XXX` folders, each with `README.md`, risk notices/reports or site documentation (`.md`) and evidence (`.pdf`) |
+| [`Surface Web/`](Surface%20Web/README.md) | 14 categories · 81 `WEB-XXX` folders, each with `README.md`, site documentation in EN and PT (`.md`) and evidence (`.pdf`) |
 | [`Map/`](Map) | Digital and physical maps (PDF) |
 | [`Reports/`](Reports) | Version 1.0 reports (Markdown) |
 | [`Tools/`](Tools) | Tool documentation (Markdown) and screenshots |
-| [`Updates/`](Updates) | Versioned history: 1.0, 1.1, 1.2 and 1.3 |
+| [`Updates/`](Updates) | Versioned history: 1.0, 1.1, 1.2, 1.3 and 1.4 ([maps](Updates/1.4/Map) · [reports](Updates/1.4/Reports)) |
 
 ## 12. Future Updates
 
 WebAtlas is an ongoing project. Potential future developments include:
 
-- [ ] Expanding Surface Web documentation.
-- [ ] Expanding Dark Web documentation.
+- [x] Own documentation for every Surface Web site (v1.4).
+- [x] Own documentation for the Dark Web sites without an individual report (v1.4).
+- [x] Official Surface Web symbols on the maps and profiles (v1.4).
+- [ ] Recapturing the evidence with discrepancies (WEB-027, WEB-032, WEB-037, WEB-039 and WEB-077).
+- [ ] Reassessing Cebulka, Breaking Bad and Tenebris (red-level indicators).
+- [ ] Redacting the `.onion` addresses visible in the Dark Web evidence PDFs.
 - [ ] Adding new services and categories.
 - [ ] Concluding the TorzonMarket review and issuing a risk notice for AirVPN.
 - [ ] Conducting further risk-level reassessments.
@@ -1005,7 +1054,7 @@ Research prioritises safety, privacy, responsibility and compliance with applica
 | **Author** | Udinocraft |
 | **Languages** | Brazilian Portuguese and British English |
 | **Purpose** | Cybersecurity Research, Documentation and Mapping |
-| **Current Version** | 1.3 |
+| **Current Version** | 1.4 |
 
 <sub>Made for education and cybersecurity research · Feito para educação e pesquisa em cibersegurança</sub>
 

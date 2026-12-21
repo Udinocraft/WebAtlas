@@ -1,5 +1,7 @@
 [🌐 WebAtlas](../../../README.md) › [Dark Web](../../README.md) › [Illegal Markets](..) › DARK-008-TomAndJerry
 
+<p align="center"><img src="../../../assets/logos/dark/DARK-008.png" alt="TomAndJerry" height="80"></p>
+
 # TomAndJerry
 
 ![Risk: RED · Extreme risk](https://img.shields.io/badge/Risk-RED%20%C2%B7%20Extreme%20risk-dc2626?style=for-the-badge) ![DARK-008](https://img.shields.io/badge/ID-DARK--008-111827?style=for-the-badge)
